@@ -1,3 +1,5 @@
+
+
 # USBC6P
 Surface mount footprints for an easy-to-solder, 6-pin SMD USB-C connector. 
 
@@ -44,7 +46,7 @@ Then you need to decide whether your device is a *Sink* (accepts current) or *So
 
 ### Sink
 
-Place *two separate* 5.1k resistors between CC1/CC2 to GND.
+Place *two separate* 5.1k resistors, one from CC1 to GND and one from CC2 to GND.
 
 ### Source
 
